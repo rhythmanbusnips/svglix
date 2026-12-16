@@ -1,0 +1,17 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "varrd — statistically validated trading edges",
+  "description": "Test any trading idea on real US stock, ETF and crypto data with institutional-grade statistics, then watch the edges you validate live — which are firing right now, with entry/stop/target prices. Full audit trail on every edge: formula, methodology, post-discovery performance, Monte Carlo, regime analysis, edge decay. Built by a team from one of the most successful derivatives firms in Chicago.",
+  "homepage": "https://www.varrd.com",
+  "license": "MIT",
+  "repository": "https://github.com/varrdinc/varrd",
+  "maintainers": [
+    "augiemazza"
+  ],
+  "remotes": [
+    {
+      "transportType": "http",
+      "url": "https://app.varrd.com/mcp"
+    }
+  ]
+}
